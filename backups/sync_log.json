@@ -1,0 +1,182 @@
+[
+    {
+        "date": "2026-03-11 14:48:23",
+        "direction": "push",
+        "results": {
+            "categories": {
+                "status": "success",
+                "count": 36
+            },
+            "users": {
+                "status": "error",
+                "msg": "Insert gagal: Could not find the 'api_token' column of 'users' in the schema cache (HTTP 400)"
+            },
+            "procurements": {
+                "status": "success",
+                "count": 469
+            },
+            "transactions": {
+                "status": "success",
+                "count": 537
+            },
+            "requests": {
+                "status": "success",
+                "count": 65
+            },
+            "request_items": {
+                "status": "success",
+                "count": 144
+            }
+        }
+    },
+    {
+        "date": "2026-03-12 11:06:33",
+        "direction": "push",
+        "results": {
+            "categories": {
+                "status": "success",
+                "count": 36
+            },
+            "users": {
+                "status": "error",
+                "msg": "Insert gagal: Could not find the 'api_token' column of 'users' in the schema cache (HTTP 400)"
+            },
+            "procurements": {
+                "status": "success",
+                "count": 469
+            },
+            "transactions": {
+                "status": "success",
+                "count": 537
+            },
+            "requests": {
+                "status": "success",
+                "count": 65
+            },
+            "request_items": {
+                "status": "success",
+                "count": 144
+            }
+        }
+    },
+    {
+        "date": "2026-03-12 11:09:40",
+        "direction": "push",
+        "results": {
+            "categories": {
+                "status": "success",
+                "count": 36
+            },
+            "users": {
+                "status": "success",
+                "count": 114
+            },
+            "procurements": {
+                "status": "success",
+                "count": 469
+            },
+            "transactions": {
+                "status": "success",
+                "count": 537
+            },
+            "requests": {
+                "status": "success",
+                "count": 65
+            },
+            "request_items": {
+                "status": "success",
+                "count": 144
+            }
+        }
+    },
+    {
+        "date": "2026-03-12 11:17:27",
+        "direction": "push",
+        "results": {
+            "categories": {
+                "status": "success",
+                "count": 36
+            },
+            "users": {
+                "status": "success",
+                "count": 114
+            },
+            "procurements": {
+                "status": "success",
+                "count": 469
+            },
+            "transactions": {
+                "status": "success",
+                "count": 537
+            },
+            "requests": {
+                "status": "success",
+                "count": 65
+            },
+            "request_items": {
+                "status": "success",
+                "count": 144
+            }
+        }
+    },
+    {
+        "date": "2026-04-06 10:09:58",
+        "direction": "push",
+        "results": {
+            "categories": {
+                "status": "success",
+                "count": 38
+            },
+            "users": {
+                "status": "success",
+                "count": 114
+            },
+            "procurements": {
+                "status": "success",
+                "count": 684
+            },
+            "transactions": {
+                "status": "success",
+                "count": 770
+            },
+            "requests": {
+                "status": "success",
+                "count": 74
+            },
+            "request_items": {
+                "status": "success",
+                "count": 168
+            }
+        }
+    },
+    {
+        "date": "2026-04-15 11:38:14",
+        "direction": "push",
+        "results": {
+            "categories": {
+                "status": "error",
+                "msg": "CURL Error: Could not resolve host: lnrxesvtiqzubwkrzpvl.supabase.co"
+            },
+            "users": {
+                "status": "error",
+                "msg": "CURL Error: Could not resolve host: lnrxesvtiqzubwkrzpvl.supabase.co"
+            },
+            "procurements": {
+                "status": "error",
+                "msg": "CURL Error: Could not resolve host: lnrxesvtiqzubwkrzpvl.supabase.co"
+            },
+            "transactions": {
+                "status": "error",
+                "msg": "CURL Error: Could not resolve host: lnrxesvtiqzubwkrzpvl.supabase.co"
+            },
+            "requests": {
+                "status": "error",
+                "msg": "CURL Error: Could not resolve host: lnrxesvtiqzubwkrzpvl.supabase.co"
+            },
+            "request_items": {
+                "status": "error",
+                "msg": "CURL Error: Could not resolve host: lnrxesvtiqzubwkrzpvl.supabase.co"
+            }
+        }
+    }
+]
